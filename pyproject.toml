@@ -1,0 +1,7 @@
+[project]
+name = "music"
+version = "0.1.0"
+description = "音频格式批量转换工具（m4a/ogg/flac/wav 等转 MP3）"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = []

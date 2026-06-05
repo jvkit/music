@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.venv/
+venv/
+env/
+ENV/
+
+# 工具二进制（用户自行下载）
+tools/*.exe
+tools/um*
+tools/QMC2*
+tools/qmc*
+
+# 输出目录
+output/
+temp/
+
+# 编辑器
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 配置文件（可选）
+config.json
